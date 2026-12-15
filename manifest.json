@@ -1,0 +1,16 @@
+{
+ "name": "Astronaut",
+ "version": "0.26",
+ "new_install_prompt_erase": true,
+ "builds": [
+  {
+   "chipFamily": "ESP32-S3",
+   "parts": [
+    {
+     "path": "astronaut-komplett.bin",
+     "offset": 0
+    }
+   ]
+  }
+ ]
+}

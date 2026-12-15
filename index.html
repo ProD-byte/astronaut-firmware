@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astronaut – Firmware aufspielen</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+<style>
+  :root { --grund: #f4f1ea; --text: #23262b; --leise: #666b73; --akzent: #e8742c; --karte: #fff; --linie: #e2ddd2; }
+  @media (prefers-color-scheme: dark) { :root { --grund: #17191c; --text: #ece9e2; --leise: #9aa0a8; --karte: #212428; --linie: #33373d; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--grund); color: var(--text); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 22px 64px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .unter { color: var(--leise); margin: 0 0 32px; }
+  .karte { background: var(--karte); border: 1px solid var(--linie); border-radius: 14px; padding: 24px; margin-bottom: 20px; }
+  ol { margin: 0; padding-left: 22px; }
+  li { margin: 8px 0; }
+  .knopf { margin: 22px 0 6px; }
+  esp-web-install-button button[slot="activate"] { font: inherit; font-weight: 600; background: var(--akzent); color: #fff; border: 0;
+    border-radius: 10px; padding: 13px 26px; cursor: pointer; }
+  esp-web-install-button button[slot="activate"]:hover { filter: brightness(1.08); }
+  .version { font-variant-numeric: tabular-nums; color: var(--leise); font-size: 15px; }
+  .hinweis { font-size: 15px; color: var(--leise); }
+  h2 { font-size: 18px; margin: 0 0 10px; }
+  code { font-size: 15px; background: color-mix(in srgb, var(--linie) 60%, transparent); padding: 1px 6px; border-radius: 5px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Astronaut – Firmware aufspielen</h1>
+  <p class="unter">Für den Desktop-Roboter mit XIAO ESP32-S3 Sense. Direkt aus dem Browser, ohne Programme zu installieren.</p>
+
+  <div class="karte">
+    <ol>
+      <li>Den Roboter mit einem USB-C-<b>Datenkabel</b> an den PC stecken (nur eine der beiden USB-Buchsen benutzen!).</li>
+      <li>Auf <b>Aufspielen</b> klicken und den Anschluss auswählen (meist „USB JTAG/serial debug unit“).</li>
+      <li>Beim ersten Mal „Gerät löschen“ bestätigen. Schon eingerichtete Roboter behalten WLAN und Einstellungen, wenn man nicht löscht.</li>
+      <li>WLAN einrichten und den Roboter steuern: mit dem PC-Programm <b>Astronaut-Werkstatt</b> (es ist auch sein „Gehirn“:
+        es sieht über die Kamera, erkennt Gesichter und sagt ihm, wohin er schauen soll). Ohne PC lebt er trotzdem und bewegt sich von selbst.</li>
+    </ol>
+    <div class="knopf">
+      <esp-web-install-button manifest="manifest.json">
+        <button slot="activate">Aufspielen</button>
+        <span slot="unsupported">Dieser Browser kann das nicht – bitte <b>Chrome</b> oder <b>Edge</b> am Computer nehmen.</span>
+        <span slot="not-allowed">Das geht nur über eine sichere Verbindung (https).</span>
+      </esp-web-install-button>
+    </div>
+    <div class="version" id="version">Aktuelle Version: …</div>
+  </div>
+
+  <div class="karte">
+    <h2>Klappt nicht?</h2>
+    <p class="hinweis">Kein Anschluss in der Liste: anderes Kabel probieren (manche laden nur). Hilft das nicht, den kleinen
+      <b>B</b>-Knopf am XIAO gedrückt halten, das Kabel einstecken, loslassen – dann erneut <b>Aufspielen</b>.</p>
+    <p class="hinweis">WLAN von Hand: im seriellen Monitor <code>wlan &lt;Name&gt; &lt;Passwort&gt;</code>, Version anzeigen: <code>hallo</code>.
+      Spätere Versionen spielt die Astronaut-Werkstatt per WLAN auf („Update per WLAN“).</p>
+  </div>
+</main>
+<script>
+  fetch("version.json", { cache: "no-store" }).then(r => r.json()).then(v => {
+    document.getElementById("version").textContent = "Aktuelle Version: " + v.version + (v.datum ? " vom " + v.datum : "");
+  }).catch(() => { document.getElementById("version").textContent = ""; });
+</script>
+</body>
+</html>
