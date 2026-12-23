@@ -1,0 +1,10 @@
+{
+ "apk": {
+  "version": "1.3",
+  "code": 13,
+  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/handy-1.3/Astro.apk",
+  "sha256": "b4edbc4dcba596ac76bd2b310eb6611f1c9e2364dd60758a6727055336bc4a73",
+  "groesse": 63530080,
+  "notiz": "Astro redet frecher, tanzt nur noch zu Musik, merkt Popeln und schaut dich an, egal wo er steht"
+ }
+}
