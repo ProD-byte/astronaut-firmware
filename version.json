@@ -1,8 +1,8 @@
 {
- "version": "0.97",
+ "version": "0.99",
  "datei": "firmware.bin",
- "md5": "8beec6cc895167126035c961573d3731",
- "groesse": 1539472,
- "datum": "23.12.2026",
- "notiz": "Tanzt durchgehend zu Musik im Zimmer und hört schneller auf, hebt beim Hochladen die Ärmchen, sagt Bescheid, wenn etwas angekommen und ein Lied angehört ist, Mund passt besser zum Gesang"
+ "md5": "c64273c3284869bd52271ca8bbd3c955",
+ "groesse": 1549856,
+ "datum": "24.12.2026",
+ "notiz": "Astro spielt den Liedtext Zeile für Zeile, zwölf neue Gesichter, hört Gesang genauer"
 }
