@@ -1,6 +1,6 @@
 {
  "name": "Astronaut",
- "version": "0.99",
+ "version": "1.0",
  "new_install_prompt_erase": true,
  "builds": [
   {
