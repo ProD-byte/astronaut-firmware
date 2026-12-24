@@ -1,17 +1,17 @@
 {
  "apk": {
-  "version": "1.7",
-  "code": 17,
-  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/handy-1.7/Astro.apk",
-  "sha256": "b5b9183a8c7afb6ed3cfb87e797435b41a7f7aaeef8d8a2405610ca881d5ff93",
-  "groesse": 63564384,
-  "notiz": "Astro spielt den Liedtext Zeile für Zeile, zwölf neue Gesichter, hört Gesang genauer"
+  "version": "1.8",
+  "code": 18,
+  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/handy-1.8/Astro.apk",
+  "sha256": "75eb4c38095ef10dad6001535f218da010aaf809828fc4b5b6a9b7aca2c7b813",
+  "groesse": 63566676,
+  "notiz": "Licht und Stille an den großen Stellen trauriger Lieder"
  },
  "werkstatt": {
-  "version": "1.1.4",
-  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/werkstatt-1.1.4/Astro-Setup.exe",
-  "sha256": "8ea517c51df28a99e99bcfefced704a953072e92df4b01dfbf9a687edb59e28c",
-  "groesse": 608371940,
-  "notiz": "Astro spielt den Liedtext Zeile für Zeile, zwölf neue Gesichter, hört Gesang genauer"
+  "version": "1.1.5",
+  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/werkstatt-1.1.5/Astro-Setup.exe",
+  "sha256": "25f16aee1e4cf1cf33729065b85d0f0b1b3c383517faaab809bbae5cb76fd2d1",
+  "groesse": 608307929,
+  "notiz": "Licht und Stille an den großen Stellen trauriger Lieder"
  }
 }
