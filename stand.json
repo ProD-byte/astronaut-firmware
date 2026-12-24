@@ -1,17 +1,17 @@
 {
  "apk": {
-  "version": "1.5",
-  "code": 15,
-  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/handy-1.5/Astro.apk",
-  "sha256": "10bab6f2d92237f40ff4d25c9174316b85215b18ff352d17a1d5f089a6e035f6",
-  "groesse": 63541088,
-  "notiz": "Tanzt durchgehend zu Musik im Zimmer und hört schneller auf, hebt beim Hochladen die Ärmchen, sagt Bescheid, wenn etwas angekommen und ein Lied angehört ist, Mund passt besser zum Gesang"
+  "version": "1.7",
+  "code": 17,
+  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/handy-1.7/Astro.apk",
+  "sha256": "b5b9183a8c7afb6ed3cfb87e797435b41a7f7aaeef8d8a2405610ca881d5ff93",
+  "groesse": 63564384,
+  "notiz": "Astro spielt den Liedtext Zeile für Zeile, zwölf neue Gesichter, hört Gesang genauer"
  },
  "werkstatt": {
-  "version": "1.1.2",
-  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/werkstatt-1.1.2/Astro-Setup.exe",
-  "sha256": "4416cd81cda92616f3a7f28f8fd3d251aea34e876671309a5c97dd7a343c0041",
-  "groesse": 608335433,
-  "notiz": "Tanzt durchgehend zu Musik im Zimmer und hört schneller auf, hebt beim Hochladen die Ärmchen, sagt Bescheid, wenn etwas angekommen und ein Lied angehört ist, Mund passt besser zum Gesang"
+  "version": "1.1.4",
+  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/werkstatt-1.1.4/Astro-Setup.exe",
+  "sha256": "8ea517c51df28a99e99bcfefced704a953072e92df4b01dfbf9a687edb59e28c",
+  "groesse": 608371940,
+  "notiz": "Astro spielt den Liedtext Zeile für Zeile, zwölf neue Gesichter, hört Gesang genauer"
  }
 }
