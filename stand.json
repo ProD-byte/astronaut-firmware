@@ -1,17 +1,17 @@
 {
  "apk": {
-  "version": "1.8",
-  "code": 18,
-  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/handy-1.8/Astro.apk",
-  "sha256": "75eb4c38095ef10dad6001535f218da010aaf809828fc4b5b6a9b7aca2c7b813",
-  "groesse": 63566676,
-  "notiz": "Licht und Stille an den großen Stellen trauriger Lieder"
+  "version": "1.9",
+  "code": 19,
+  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/handy-1.9/Astro.apk",
+  "sha256": "6a1bf21805d57c9cb21201e68940335df32285b4c404fa3dfb448061c424d42a",
+  "groesse": 63590780,
+  "notiz": "Jeder Astro wird anders: Lieblingslieder, gemeinsame Erinnerungen, Insider, und er wächst mit der Zeit mit"
  },
  "werkstatt": {
-  "version": "1.1.5",
-  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/werkstatt-1.1.5/Astro-Setup.exe",
-  "sha256": "25f16aee1e4cf1cf33729065b85d0f0b1b3c383517faaab809bbae5cb76fd2d1",
-  "groesse": 608307929,
-  "notiz": "Licht und Stille an den großen Stellen trauriger Lieder"
+  "version": "1.1.6",
+  "url": "https://github.com/ProD-byte/astronaut-firmware/releases/download/werkstatt-1.1.6/Astro-Setup.exe",
+  "sha256": "877ee44c754c93d3d6290ed44803694a377f42843323626c3cfc3cc0283fbb73",
+  "groesse": 608431600,
+  "notiz": "Jeder Astro wird anders: Lieblingslieder, gemeinsame Erinnerungen, Insider, und er wächst mit der Zeit mit"
  }
 }
